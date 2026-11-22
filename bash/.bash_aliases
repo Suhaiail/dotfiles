@@ -28,3 +28,6 @@ alias cls="clear"
 
 # Go up one directory
 alias ..="cd .."
+
+# Short docker compose
+alias dc="docker compose"
