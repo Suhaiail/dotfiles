@@ -31,3 +31,6 @@ alias ..="cd .."
 
 # Short docker compose
 alias dc="docker compose"
+
+# Human-readable memory
+alias free="free -h"
