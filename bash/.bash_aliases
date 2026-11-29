@@ -34,3 +34,6 @@ alias dc="docker compose"
 
 # Human-readable memory
 alias free="free -h"
+
+# Recent history
+alias h="history | tail -20"
