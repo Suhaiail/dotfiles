@@ -37,3 +37,6 @@ alias free="free -h"
 
 # Recent history
 alias h="history | tail -20"
+
+# Python shorthand
+alias py="python3"
