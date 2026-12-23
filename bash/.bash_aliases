@@ -43,3 +43,6 @@ alias py="python3"
 
 # Human-readable disk usage
 alias df="df -h"
+
+# Colored tree output
+alias tree="tree -C --dirsfirst"
