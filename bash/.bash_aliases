@@ -40,3 +40,6 @@ alias h="history | tail -20"
 
 # Python shorthand
 alias py="python3"
+
+# Human-readable disk usage
+alias df="df -h"
