@@ -49,3 +49,6 @@ alias tree="tree -C --dirsfirst"
 
 # Go up two directories
 alias ...="cd ../.."
+
+# Reload shell config
+alias reload="source ~/.bashrc"
