@@ -52,3 +52,6 @@ alias ...="cd ../.."
 
 # Reload shell config
 alias reload="source ~/.bashrc"
+
+# Show public IP
+alias myip="curl -s ifconfig.me"
